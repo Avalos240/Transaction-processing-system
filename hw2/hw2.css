@@ -1,0 +1,152 @@
+  /*
+Name: Carlos Avalos
+Date created: 03/02/2026
+Date last edited: 03/23/2026
+Version: 1.0
+Description: Homework 2 CSS 
+*/
+
+header {
+    width: 100%;
+    background-color: lightgray;
+}
+
+body {
+    display: float;
+    flex-direction: column;
+    align-items: left;
+    background: lightgray;
+    margin: 0;
+    height: 100%;
+    min-height: 100vh;
+}
+
+form {
+    flex-grow: 1;
+}
+
+h1, h2 {
+    text-align: left;
+    font-family: sans-serif;
+    font-weight: bold;
+    flex-grow: 1;
+}
+
+main {
+    text-align: left;
+    font-family: sans-serif;
+    font-weight: normal;
+    flex-grow: 1;
+}
+
+.image {
+    text-align: left;
+}
+
+.td1 {
+    text-align: left;
+    font-family: "optima", sans-serif;
+    font-weight: normal;
+    padding-right: 12px;
+}
+
+table td{
+    padding: 6px 10px;
+}
+
+table {
+  border-collapse: collapse;
+  margin: 0 auto;
+}
+
+th {
+    text-align: center;
+    font-family: sans-serif;
+}
+
+footer {
+    margin-top: auto;
+    width: 100%;
+    background-color: lightgray;
+    height: 2.0rem;
+}
+
+#footer {
+    text-align: left;
+    font-family: "optima", sans-serif;
+    font-weight: normal;
+    margin-right: 10px;
+}
+
+label {
+    text-align: left;
+    font-family: "optima", sans-serif;
+    font-weight: normal;
+}
+
+input {
+    text-align: left;
+    font-family: "optima", sans-serif;
+    font-weight: normal;
+}
+
+textarea {
+    text-align: left;
+    font-family: "optima", sans-serif;
+    font-weight: normal;
+}
+
+#today {
+    text-align: left;
+    font-family: "optima", sans-serif;
+    font-weight: normal;
+    margin-right: 5px;
+}
+
+p {
+    text-align: right;
+    font-family: "optima", sans-serif;
+    font-weight: normal;
+}
+
+.error {
+    color: lightgrey;
+    font-size: 12;
+    font-family: sans-serif;
+    font-weight: normal;
+}
+
+.pword-message {
+    text-align: right;
+    font-family: sans-serif;
+    font-weight: normal;
+    position: relative;
+    left: 100px;
+    background: transparent;
+    padding: 10px;
+    border-spacing: 2px;
+    border-radius: 20px;
+    color: lightgrey;
+}
+
+#review {
+    margin-top: 5px;
+}
+
+table.output,
+tr.output,
+td.output {
+    width: 500px;
+    background-color: lightgray;
+    padding: 10px;
+    border-spacing: 2px;
+    border-radius: 20px;
+    color: black;
+}
+
+td.output {
+    width: 500px;
+    background-color: lightgray;
+    padding: 10px;
+    border-spacing: 2px;
+}
